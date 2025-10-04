@@ -1,0 +1,52 @@
+<div class="wrapper" style="
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  flex: 1; ">
+
+  <nav>
+     <div class = "nav-wrapper teal">
+      <a href ="#" class="brand-logo center"> Pokédex</a>
+     </div>
+  </nav>
+  <!-- <p appHighlight >Highlight me!</p> -->
+   <!--  for (let i : number=0; i<2; i++)
+     console.log($pokemonList[i].name); -->
+  <!-- <strong>Saisissez un nombre puis appuyer sur ENTRE pour afficher le pokémon correspondant</strong><br><br>
+  <input
+      #input
+      (keyup.enter) ="selectPokemon(input.value)"
+      type ="text"
+      placeholder="Saisissez un nombre"
+      
+  > -->
+  <!-- <P>{{ input.value }}</P> -->
+  <!-- <P *ngIf="!pokemonSelected">
+    Le Pokémon que vous avez demandé à afficher n'exite pas !
+  </P>
+  
+  <P *ngIf="pokemonSelected">
+    Vous avez demandé à afficher le pokémon {{ pokemonSelected.name }}
+  </P> -->
+  <!-- ><button data-action="save">Click to Save</button> -->
+  
+  <router-outlet></router-outlet>
+  <footer style="background-color: #1a1a1a; color: #fff; padding: 2rem 1rem; text-align: center; font-family: 'Segoe UI', sans-serif;">
+    <div style="max-width: 800px; margin: auto;">
+      <p style="font-size: 1.2rem; margin-bottom: 0.5rem;">
+        Créé avec ❤️ par <strong id="prenom">&#64;Aranguz Tîndi</strong>
+      </p>
+      <div style="margin: 1rem 0;">
+        <a href="#" style="margin: 0 10px; color: #ccc; text-decoration: none;" aria-label="Facebook">📘</a>
+        <a href="#" style="margin: 0 10px; color: #ccc; text-decoration: none;" aria-label="Twitter">🐦</a>
+        <a href="#" style="margin: 0 10px; color: #ccc; text-decoration: none;" aria-label="LinkedIn">💼</a>
+        <a href="#" style="margin: 0 10px; color: #ccc; text-decoration: none;" aria-label="GitHub">💻</a>
+      </div>
+      <p style="font-size: 0.9rem; color: #777;">&copy; 2025 Tous droits réservés.</p>
+    </div>
+  </footer>
+</div>
+
+
+
+

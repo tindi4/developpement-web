@@ -1,0 +1,22 @@
+.ng-valid[required]{
+    border-left : 5px solid #42A948
+}
+
+.ng-invalid:not(form) {
+    border-left : 5px solid #A94442
+}
+.card-panel {
+    font-size: medium;
+    padding : .5rem;
+
+}
+
+label{
+    padding-left: 0;
+    display: block;
+    text-align: left;
+}
+
+.form-group {
+    display: inline;
+}

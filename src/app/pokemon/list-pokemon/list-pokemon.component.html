@@ -1,0 +1,28 @@
+
+<div class="container">
+  <div class="row">
+    <app-search-pokemon class="s12 l6 m4"></app-search-pokemon>
+    
+    <div *ngFor="let pokemonCurrent of pokemonList" class=" col l4 m6 s12">
+      <div (click)="goToPokemon(pokemonCurrent)" class="card horizontal" PkmnBorderCard ="orange">
+        <div class="card-image">
+            <img [src]="pokemonCurrent.picture">
+        </div>
+        <div class="card-stacked" >
+          <div class="card-content">
+            <p> {{ pokemonCurrent.name }} </p>
+            <p><small> {{pokemonCurrent.created | date :"dd-mm-yyyy" }} </small></p>
+            <span *ngFor="let type of pokemonCurrent.types" class="{{ type | pokemonTypeColor}}">
+              {{ type }}
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<a class="btn-floating btn-large waves-effect waves-light red z-depth-3" 
+  style ="position: fixed; bottom: 20px; right: 20px;"
+  routerLink='/pokemons/add'
+>+</a>
